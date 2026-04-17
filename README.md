@@ -32,6 +32,7 @@ VeloraFinanceManager vise à évoluer vers une plateforme complète de gestion f
 ---
 
 ## 🏗️ Architecture du projet
+```
 velora-finance-manager/
 │
 ├── core/
@@ -66,7 +67,7 @@ velora-finance-manager/
 ├── docs/
 ├── tests/
 └── README.md
-
+```
 
 ---
 
