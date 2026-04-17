@@ -178,6 +178,7 @@ Développé Anthony Moussavou
 
 ** "Donner à chaque utilisateur un contrôle total, simple et intelligent sur ses finances personnelles." **
 
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
